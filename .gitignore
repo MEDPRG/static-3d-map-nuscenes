@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+
+# Dataset
+data/
+
+# Generated outputs
+output/
+outputs/
+
+# Point clouds and videos
+*.pcd
+*.ply
+*.npy
+*.mp4
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
